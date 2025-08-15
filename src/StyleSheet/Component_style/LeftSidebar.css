@@ -1,0 +1,104 @@
+.ls{
+    background-color: #001030;
+    color: #fff;
+    height: 75vh;
+    overflow: hidden;
+}
+.ls .ls_top{
+    padding: 20px;
+}
+.ls .ls_nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.ls_nav .logo{
+    max-width: 140px;
+}
+.ls_nav .menu .menu_icon{
+    max-height: 20px;
+    opacity: 0.6;
+    cursor: pointer;
+}
+.ls .ls_sreach{
+    background-color: #002670;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    margin: 10px 0px;
+}
+.ls_sreach .Serach_icon{
+    width: 16px;
+}
+.ls_sreach input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #c8c8c8;
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+.ls_list{
+    display: flex;
+    flex-direction: column;
+    height: 75%;
+    overflow-y: scroll;
+}
+.ls .friends img{
+    width: 35px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+}
+.ls .friends {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 13px;
+    border-bottom: 1px solid #ccc;
+}
+.ls .friends div{
+    display: flex;
+    flex-direction: column;
+}
+.ls .friends span{
+    color: #9f9f9f;
+    font-size: 11px;
+}
+.friends:hover{
+   background-color: #077eff; 
+}
+.friends:hover span{
+    color: #fff;
+}
+.ls_nav .menu{
+    position: relative;
+    padding: 10px 0px;
+}
+.ls_nav .menu:hover .sub_menu{
+    display: block;
+}
+.menu .sub_menu{
+    position: absolute;
+    top: 82%;
+    right: 0;
+    width: 130px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+    display: none;
+}
+.sub_menu hr{
+    border: none;
+    background-color: #ccc;
+    height: 1px;
+    margin: 8px 0px;
+}
+.sub_menu p{
+    font-size: 14px;
+    cursor: pointer;
+}
